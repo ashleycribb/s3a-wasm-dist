@@ -121,7 +121,7 @@ export class WasmAgentSnapshot {
      */
     search_claims_text(query: string, top_k?: number | null, include_hidden?: boolean | null): any;
     /**
-     * Searches indexed claims by vector embedding using SIMD-accelerated cosine similarity.
+     * Searches indexed claims by vector embedding using cosine similarity.
      */
     search_claims_vector(query_embedding: Float32Array, top_k?: number | null, min_score?: number | null, include_hidden?: boolean | null): any;
     /**

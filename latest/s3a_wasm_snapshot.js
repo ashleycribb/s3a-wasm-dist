@@ -412,7 +412,7 @@ export class WasmAgentSnapshot {
         return takeFromExternrefTable0(ret[0]);
     }
     /**
-     * Searches indexed claims by vector embedding using SIMD-accelerated cosine similarity.
+     * Searches indexed claims by vector embedding using cosine similarity.
      * @param {Float32Array} query_embedding
      * @param {number | null} [top_k]
      * @param {number | null} [min_score]
