@@ -1,0 +1,4 @@
+source: ashleycribb/s3a-storage@db1e135c15cac9895824730ea19bfc770174a406
+version: v0.2.57
+sha256(s3a_wasm_snapshot_bg.wasm): f2aec0b53a4f247de105da749ff94927712e42779cdaaeefcaea7f1baf6e5f5f
+built: 2026-12-21T19:19:06Z by wasm-dist run 50878822075
