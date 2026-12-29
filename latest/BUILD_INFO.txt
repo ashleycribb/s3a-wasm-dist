@@ -1,4 +1,4 @@
-source: ashleycribb/s3a-storage@6e8f9463b14013889ff09434679e6d25672e8e59
-version: v0.2.66
-sha256(s3a_wasm_snapshot_bg.wasm): 31921a2bef011a4fe144fab86a00c93a1dc1735e058e7b8e60b253bcd34c0988
-built: 2026-12-29T06:39:27Z by wasm-dist run 52465962934
+source: ashleycribb/s3a-storage@4241e6b53a49280cc7d4373ef09cd96f26320ac1
+version: v0.2.67
+sha256(s3a_wasm_snapshot_bg.wasm): 4c700e55a7e01f001dfa8c4fcb5e16b9fb61f81f458a54163abe197a70985603
+built: 2026-12-29T06:56:15Z by wasm-dist run 52468260353
