@@ -699,22 +699,6 @@ export function read_embedded_registry(archive_bytes) {
 }
 
 /**
- * @returns {number}
- */
-export function tool_openalex_query() {
-    const ret = wasm.tool_openalex_query();
-    return ret >>> 0;
-}
-
-/**
- * @returns {number}
- */
-export function tool_publish() {
-    const ret = wasm.tool_publish();
-    return ret >>> 0;
-}
-
-/**
  * Standalone function resolving an xAPI IRI or label to its 32-bit integer verb_id.
  * @param {string} iri
  * @returns {number | undefined}

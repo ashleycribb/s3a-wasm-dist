@@ -209,10 +209,6 @@ export function put_paper(archive_bytes: Uint8Array, paper_json: string): Uint8A
  */
 export function read_embedded_registry(archive_bytes: Uint8Array): any;
 
-export function tool_openalex_query(): number;
-
-export function tool_publish(): number;
-
 /**
  * Standalone function resolving an xAPI IRI or label to its 32-bit integer verb_id.
  */
@@ -243,8 +239,6 @@ export interface InitOutput {
     readonly new_session: (a: number, b: number) => [number, number, number];
     readonly put_paper: (a: number, b: number, c: number, d: number) => [number, number, number, number];
     readonly read_embedded_registry: (a: number, b: number) => [number, number, number];
-    readonly tool_openalex_query: () => number;
-    readonly tool_publish: () => number;
     readonly verb_id_for_iri: (a: number, b: number) => number;
     readonly verify_rfc3161_token: (a: number, b: number, c: number, d: number, e: number, f: number) => [number, number, number];
     readonly wasmagentsnapshot_add_claim: (a: number, b: number, c: number, d: number, e: number, f: number, g: number, h: number, i: number) => [number, number, number];
